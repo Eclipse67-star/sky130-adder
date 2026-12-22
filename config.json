@@ -1,7 +1,9 @@
 {
     "DESIGN_NAME": "adder_subtractor",
-    "VERILOG_FILES": ["dir::src/adder_subtractor.v"],
+    "VERILOG_FILES": ["dir::src/adder_subtractor.sv"],
+    "USE_SLANG": true,
     "CLOCK_PORT": null,
     "FP_SIZING": "absolute",
     "DIE_AREA": [0, 0, 60, 60]
 }
+
